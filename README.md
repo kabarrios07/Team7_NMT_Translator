@@ -109,7 +109,7 @@ checkpoint and a suitable GPU. The web translator also requires the trained
 `artifacts/final_lora_adapter/` folder.
 Repository and Resources
 
-GitHub Repository:
+## GitHub Repository:
 
 https://github.com/kabarrios07/Team7_NMT_Translator
 
