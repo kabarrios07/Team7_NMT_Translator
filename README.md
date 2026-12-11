@@ -107,3 +107,12 @@ training loss, BLEU/chrF/TER, baseline-vs-LoRA comparison, latency, and translat
 examples require running the model-training/evaluation notebook with the NLLB
 checkpoint and a suitable GPU. The web translator also requires the trained
 `artifacts/final_lora_adapter/` folder.
+Repository and Resources
+
+GitHub Repository:
+
+https://github.com/kabarrios07/Team7_NMT_Translator
+
+Model Adapter Release:
+
+https://github.com/kabarrios07/Team7_NMT_Translator/releases/tag/v2.3.4
