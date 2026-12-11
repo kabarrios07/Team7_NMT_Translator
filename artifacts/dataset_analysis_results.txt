@@ -1,0 +1,16 @@
+TEAM 8 — DATASET ANALYSIS RESULTS
+Original rows: 2000
+Rows with missing/blank values removed: 0
+Duplicate rows removed: 0
+Cleaned aligned rows: 2000
+Train rows: 1400 (70.0%)
+Validation rows: 300 (15.0%)
+Test rows: 300 (15.0%)
+
+Dataset columns: English, Bato, Caramoran
+Six supervised translation directions are represented in the training notebook.
+
+IMPORTANT: BLEU/chrF/TER, baseline-vs-LoRA comparison, training loss,
+and inference latency are model-dependent results. They are not generated
+by this preprocessing script. Run the NMT notebook with a trained model
+and GPU runtime to obtain those actual results; do not report invented scores.

@@ -1,0 +1,7 @@
+direction,train_pairs,validation_pairs,test_pairs
+English -> Bato,1400,300,300
+Bato -> English,1400,300,300
+English -> Caramoran,1400,300,300
+Caramoran -> English,1400,300,300
+Bato -> Caramoran,1400,300,300
+Caramoran -> Bato,1400,300,300
