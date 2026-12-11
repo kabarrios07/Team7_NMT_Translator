@@ -1,0 +1,11 @@
+Unnamed: 0,source_text,target_text,source_language,target_language,prediction,sentence_bleu,error_category,review_notes
+757,Translate from Bato to English: Maski ang aksy...,Even when the action is simply “observe more c...,Bato,English,Even simple observational actions remain valua...,2.490612,,
+1230,Translate from English to Bato: You are welcom...,Wara nin anuman. Maski nagkapira sana kaini an...,English,Bato,Nakakabawas sa presyur kang pagtaas kang mga p...,2.579206,,
+1477,Translate from Bato to English: Pagkatapos mag...,"After tracking for a month, many people are su...",Bato,English,"After recording one-month expenses, some peopl...",2.582802,,
+1082,Translate from English to Caramoran: Because i...,Ta ligtas an pagtipig nin kwarta duman asin ma...,English,Caramoran,Ta naghahatag ini nin ligtas na lugar para mag...,2.707658,,
+778,Translate from Bato to Caramoran: Ang pagsunod...,May ibang mga bakaran na regular na nagluluwas...,Bato,Caramoran,Ang pagsunod sa mga produktong dakor ang supla...,2.831656,,
+774,Translate from English to Bato: Some markets p...,Ang pagsunod sa mga produktong dakol ang suppl...,English,Bato,May mga merkado na pirming nagpublikar ning re...,3.009804,,
+342,Translate from English to Bato: Lower friction...,Kung mas madali ang paghimo ning marinas na gi...,English,Bato,Ang mas diit na pag-iwas sa mga problema nakak...,3.027253,,
+1574,Translate from English to Caramoran: Advance i...,"Kun maaga tang ihanda an sistema, may panahon ...",English,Caramoran,An una na pag-install kan mga sistema nagtatao...,3.037294,,
+729,Translate from Caramoran to English: An pagbal...,Balance between preparedness and efficiency re...,Caramoran,English,Balancing readiness with proper use of tools i...,3.089055,,
+594,Translate from English to Bato: That desperati...,"Dahil sa desperasyon, mas dakul ang gadangog s...",English,Bato,Ang desperasyon na yan nagpapakusog kang mga t...,3.114248,,

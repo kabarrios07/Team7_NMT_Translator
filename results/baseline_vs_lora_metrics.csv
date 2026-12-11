@@ -1,0 +1,3 @@
+Unnamed: 0,Model,BLEU,chrF++,TER
+0,Zero-shot baseline,2.303429,21.775899,225.39518
+1,Fine-tuned LoRA,35.876263,59.032926,51.671417

@@ -1,0 +1,26 @@
+{
+  "source": "executed uploaded notebook",
+  "device": "Tesla T4",
+  "dataset_rows": 2000,
+  "cleaned_rows": 2000,
+  "train_rows": 1400,
+  "validation_rows": 300,
+  "test_rows": 300,
+  "expanded_train_examples": 8400,
+  "expanded_validation_examples": 1800,
+  "expanded_test_examples": 1800,
+  "epochs": 15,
+  "steps": 31500,
+  "train_loss": 1.435215,
+  "validation_loss": 1.426463,
+  "baseline": {
+    "BLEU": 2.303429,
+    "chrF++": 21.775899,
+    "TER": 225.39518
+  },
+  "fine_tuned_lora": {
+    "BLEU": 35.876263,
+    "chrF++": 59.032926,
+    "TER": 51.671417
+  }
+}

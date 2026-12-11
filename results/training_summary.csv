@@ -1,0 +1,12 @@
+Metric,Value
+Training epochs completed,15
+Training steps,31500
+Final training loss,1.435215
+Final validation loss,1.426463
+Training runtime (seconds),6902.0568
+Training samples per second,18.255
+Training steps per second,4.564
+GPU used,Tesla T4
+Trainable parameters,1179648
+All model parameters,616252416
+Trainable parameter percentage,0.1914

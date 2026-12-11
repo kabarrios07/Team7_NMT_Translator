@@ -1,0 +1,7 @@
+Unnamed: 0,Direction,BLEU,chrF++,TER,Test examples
+0,English → Bato,25.969821,54.263354,58.039673,300
+1,Bato → English,36.308115,57.964782,52.460663,300
+2,English → Caramoran,23.532282,50.345593,62.462253,300
+3,Caramoran → English,36.241164,56.357752,53.331101,300
+4,Bato → Caramoran,43.767452,65.615475,44.134727,300
+5,Caramoran → Bato,47.938287,68.555827,40.326721,300
